@@ -1,6 +1,6 @@
 # KDM: Browser & Downloader
 
-KDM (Kencang Download Manager) adalah aplikasi browser sekaligus downloader untuk Android. Ringan, cuma sekitar 333 KB, jalan di Android 7.0 ke atas.
+KDM (Kencang Download Manager) adalah aplikasi browser sekaligus downloader untuk Android. Ringan, cuma sekitar 373 KB, jalan di Android 7.0 ke atas.
 
 ## Fitur
 
@@ -25,7 +25,7 @@ KDM (Kencang Download Manager) adalah aplikasi browser sekaligus downloader untu
 
 ## Download
 
-Unduh APK rilis v1.1 (versionCode: 17) dari halaman [Releases](https://github.com/aldiabvi/kdm/releases/tag/v1.1).
+Unduh APK rilis v1.2 (versionCode: 25) dari halaman [Releases](https://github.com/aldiabvi/kdm/releases/tag/v1.2).
 
 ## Catatan
 
