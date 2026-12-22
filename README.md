@@ -1,7 +1,5 @@
 # KDM — Browser & Downloader
 
-KDM (Kencang Download Manager) adalah aplikasi browser sekaligus pengunduh (downloader) untuk Android. Aplikasi ini ringan dan dapat berjalan di Android 7.0 ke atas.
-
 ## Fitur
 
 ### Browser
