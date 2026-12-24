@@ -9,6 +9,8 @@
 - AdBlock bawaan untuk memblokir iklan dan pop-up; dapat dimatikan melalui menu titik tiga/Setting
 - Pemblokiran pop-up iklan
 - Notifikasi pembaruan otomatis dari GitHub
+- Perbaikan scroll
+- Perbaikan force close
 
 ### Unduhan
 
@@ -20,18 +22,20 @@
 - Unduh video media sosial: pratinjau, pilihan kualitas, TikTok tanpa watermark, dan MP3
 - Unduh banyak tautan sekaligus, potong video, dan ubah video menjadi audio
 - Putar hasil unduhan langsung di aplikasi
+- Fitur MP4
 
 ### Tampilan
 
 - Header tidak bertabrakan dan tampilan rapi di semua layar
 - Tema warna 13 pilihan, mode terang/gelap hitam pekat
+- Saklar tema
 - Dialog pekat yang jelas terbaca
 - Responsif di semua layar
 - Bahasa Indonesia / English
 
 ## Unduh
 
-Unduh APK rilis terbaru (v1.3, versionCode: 60) dari halaman [Releases](https://github.com/aldiabvi/kdm/releases).
+Unduh APK rilis terbaru (v1.4, versionCode: 116, 4,78 MB) dari halaman [Releases](https://github.com/aldiabvi/kdm/releases).
 
 ## Catatan
 
